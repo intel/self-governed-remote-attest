@@ -1,0 +1,875 @@
+2026-04-09T08:37:17.577878Z|cov-build|265105|info|> cov-build 2025.3.0 (build 393dab6634 p-2025.3-push-64)
+2026-04-09T08:37:17.577904Z|cov-build|265105|info|> Coverity Build Capture (64-bit) version 2025.3.0 on Linux 6.8.0-1028-intel x86_64
+2026-04-09T08:37:17.577904Z|cov-build|265105|info|> Internal version numbers: 393dab6634 p-2025.3-push-64
+2026-04-09T08:37:17.577904Z|cov-build|265105|info|> 
+2026-04-09T08:37:17.577915Z|cov-build|265105|info|> Dumping from hostname : master
+2026-04-09T08:37:17.577915Z|cov-build|265105|info|> 
+2026-04-09T08:37:17.577919Z|cov-build|265105|info|> Platform info:
+2026-04-09T08:37:17.577919Z|cov-build|265105|info|> Sysname = Linux
+2026-04-09T08:37:17.577919Z|cov-build|265105|info|> Release = 6.8.0-1028-intel
+2026-04-09T08:37:17.577919Z|cov-build|265105|info|> Machine = x86_64
+2026-04-09T08:37:17.577919Z|cov-build|265105|info|> 
+2026-04-09T08:37:17.577919Z|cov-build|265105|info|> 
+2026-04-09T08:37:17.577929Z|cov-build|265105|info|> cov-build command: cov-build --dir irpe make 
+2026-04-09T08:37:17.577933Z|cov-build|265105|info|> cov-build expanded command: cov-build --dir irpe make 
+2026-04-09T08:37:17.578047Z|cov-build|265105|info|> build command: /usr/bin/make
+2026-04-09T08:37:17.578056Z|cov-build|265105|info|> thunk command: /opt/cov-analysis-linux64-2025.3.0/bin/cov-internal-thunk.sh make
+2026-04-09T08:37:17.578056Z|cov-build|265105|info|> 
+2026-04-09T08:37:17.578062Z|cov-build|265105|info|> Set MSBUILDDISABLENODEREUSE to 1
+2026-04-09T08:37:17.578065Z|cov-build|265105|info|> Set UseSharedCompilation to false.
+2026-04-09T08:37:17.578072Z|cov-build|265105|info|> Set COVERITY_BIN to /opt/cov-analysis-linux64-2025.3.0/bin
+2026-04-09T08:37:17.578082Z|cov-build|265105|info|> Set COVERITY_SITE_CC to ar;g++;gcc;ld
+2026-04-09T08:37:17.578086Z|cov-build|265105|info|> Set COVERITY_SITE_CC_CAPTURE_DESCENDANTS to 
+2026-04-09T08:37:17.578091Z|cov-build|265105|info|> Set COVERITY_TEMP to /tmp/cov-root/936993302b28db95667210e4533074d1
+2026-04-09T08:37:17.578100Z|cov-build|265105|info|> Set COVERITY_COMMON_TEMP to /tmp
+2026-04-09T08:37:17.578105Z|cov-build|265105|info|> Set COVERITY_IDIR to /home/stian/applications.services.self-governed-remote-attest/RPE/irpe
+2026-04-09T08:37:17.578128Z|cov-build|265105|info|> Set COVERITY_OUTPUT to /home/stian/applications.services.self-governed-remote-attest/RPE/irpe/build-log.txt
+2026-04-09T08:37:17.578130Z|cov-build|265105|info|> Set COVERITY_LOG to /home/stian/applications.services.self-governed-remote-attest/RPE/irpe/build-log.txt
+2026-04-09T08:37:17.578142Z|cov-build|265105|info|> Set COVERITY_OUTPUT_ENCODING to UTF-8
+2026-04-09T08:37:17.578147Z|cov-build|265105|info|> Set COVERITY_SYSTEM_ENCODING to UTF-8
+2026-04-09T08:37:17.578152Z|cov-build|265105|info|> Set COVERITY_EMIT to /home/stian/applications.services.self-governed-remote-attest/RPE/irpe/emit
+2026-04-09T08:37:17.578174Z|cov-build|265105|info|> Set COVERITY_IS_COMPILER to 0
+2026-04-09T08:37:17.578176Z|cov-build|265105|info|> Set COVERITY_TOP_PROCESS to 0
+2026-04-09T08:37:17.578178Z|cov-build|265105|info|> Set COVERITY_IS_COMPILER_DESCENDANT to 0
+2026-04-09T08:37:17.578181Z|cov-build|265105|info|> Set COVERITY_DISENGAGE_EXES to "qemuwrapper;qemu-aarch64;qemu-alpha;qemu-arm;qemu-armeb;qemu-cris;qemu-i386;qemu-m68k;qemu-microblaze;qemu-mips;qemu-mipsel;qemu-nios2;qemu-ppc;qemu-ppc64;qemu-ppc64abi32;qemu-sh4;qemu-sh4eb;qemu-sparc;qemu-sparc32plus;qemu-sparc64;qemu-x86_64;ldd"
+2026-04-09T08:37:17.578252Z|cov-build|265105|info|> Set COVERITY_EXEC_LOG_DIR to /home/stian/applications.services.self-governed-remote-attest/RPE/irpe/exec-log/936993302b28db95667210e4533074d1
+2026-04-09T08:37:17.578269Z|cov-build|265105|info|> 
+2026-04-09T08:37:17.578269Z|cov-build|265105|info|> 
+2026-04-09T08:37:17.578269Z|cov-build|265105|info|> Dumping configuration:
+2026-04-09T08:37:17.578269Z|cov-build|265105|info|> 
+2026-04-09T08:37:17.578276Z|cov-build|265105|info|> User/default configuration:
+2026-04-09T08:37:17.578276Z|cov-build|265105|info|> 
+2026-04-09T08:37:17.578279Z|cov-build|265105|info|> Configuration read from: command-line
+2026-04-09T08:37:17.578279Z|cov-build|265105|info|> Node: coverity
+2026-04-09T08:37:17.578279Z|cov-build|265105|info|>   Node: config
+2026-04-09T08:37:17.578279Z|cov-build|265105|info|>     Node: include Value: /opt/cov-analysis-linux64-2025.3.0/config/coverity_config.xml
+2026-04-09T08:37:17.578279Z|cov-build|265105|info|>   Node: config
+2026-04-09T08:37:17.578279Z|cov-build|265105|info|>     Node: prevent
+2026-04-09T08:37:17.578279Z|cov-build|265105|info|>       Node: dir Value: /home/stian/applications.services.self-governed-remote-attest/RPE/irpe
+2026-04-09T08:37:17.578279Z|cov-build|265105|info|> 
+2026-04-09T08:37:17.578300Z|cov-build|265105|info|> Configuration read from: /opt/cov-analysis-linux64-2025.3.0/config/coverity_config.xml
+2026-04-09T08:37:17.578300Z|cov-build|265105|info|> Node: coverity
+2026-04-09T08:37:17.578300Z|cov-build|265105|info|>   Node: cit_version Value: 1
+2026-04-09T08:37:17.578300Z|cov-build|265105|info|>   Node: config
+2026-04-09T08:37:17.578300Z|cov-build|265105|info|>     Node: include Value: /opt/cov-analysis-linux64-2025.3.0/config/gcc-config-0/coverity_config.xml
+2026-04-09T08:37:17.578300Z|cov-build|265105|info|>     Node: include Value: /opt/cov-analysis-linux64-2025.3.0/config/g++-config-0/coverity_config.xml
+2026-04-09T08:37:17.578300Z|cov-build|265105|info|>     Node: include Value: /opt/cov-analysis-linux64-2025.3.0/config/g++cc-config-0/coverity_config.xml
+2026-04-09T08:37:17.578300Z|cov-build|265105|info|>     Node: include Value: /opt/cov-analysis-linux64-2025.3.0/config/g++-config-1/coverity_config.xml
+2026-04-09T08:37:17.578300Z|cov-build|265105|info|>     Node: include Value: /opt/cov-analysis-linux64-2025.3.0/config/g++cc-config-1/coverity_config.xml
+2026-04-09T08:37:17.578300Z|cov-build|265105|info|>     Node: include Value: /opt/cov-analysis-linux64-2025.3.0/config/ld-config-0/coverity_config.xml
+2026-04-09T08:37:17.578300Z|cov-build|265105|info|>     Node: include Value: /opt/cov-analysis-linux64-2025.3.0/config/ar-config-0/coverity_config.xml
+2026-04-09T08:37:17.578300Z|cov-build|265105|info|> 
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|> Configuration read from: /opt/cov-analysis-linux64-2025.3.0/config/gcc-config-0/coverity_config.xml
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|> Node: coverity
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>   Node: cit_version Value: 1
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>   Node: config
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>     Node: build
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>       Node: compiler
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: comp_name Value: gcc
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: comp_name Value: gcc-13
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: comp_name Value: x86_64-linux-gnu-gcc-13
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: comp_dir Value: /usr/bin
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: comp_translator Value: gcc
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: comp_lang Value: C
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: comp_front_end Value: cov-emit
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: comp_desc Value: GNU C compiler
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: comp_next_type Value: g++
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: comp_generic Value: gnu
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: comp_require
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: id Value: gcc-gcc-13.3.0-0
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: version Value: 13.3.0
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: is_compiler Value: true
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: is_linker Value: true
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: target_platform Value: all
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>       Node: options
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: id Value: gcc-gcc-13.3.0-0
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: compile_options
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: sysinclude_dir Value: /usr/lib/gcc/x86_64-linux-gnu/13/include
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: sysinclude_dir Value: /usr/local/include
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: sysinclude_dir Value: /usr/include/x86_64-linux-gnu
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: sysinclude_dir Value: /usr/include
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: dryrun_switch Value: -E
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: dryrun_switch Value: -v
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: dump_macros_arg Value: -dM
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: dump_macros_arg Value: -E
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: preprocess_remove_arg Value: -o.+
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: preprocess_remove_arg Value: -c
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: preprocess_remove_arg Value: -Werror
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: preprocess_remove_next_arg Value: -o
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: preprocess_switch Value: -E
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: preprocess_switch Value: -U__BLOCKS__
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: preprocess_switch Value: -xc
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: preprocess_compile_switch Value: -C
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: preprocess_output Value: -
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: dryrun_output Value: 2
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: pre_preinclude_file Value: /opt/cov-analysis-linux64-2025.3.0/config/gcc-config-0/coverity-compiler-compat.h
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: macro_pre_preinclude_file Value: /opt/cov-analysis-linux64-2025.3.0/config/gcc-config-0/coverity-macro-compat.h
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: prepend_arg Value: --coverity_config_md5=877149cbf2cea0cf7d2c8b619531eae4
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: prepend_arg Value: --fixed_point
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: prepend_arg Value: --add_type_modifier=__coverity___fpreg
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: prepend_arg Value: --add_type_modifier=__coverity_decimal
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: prepend_arg Value: --add_type_modifier=__coverity_float
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: prepend_arg Value: --add_type_modifier=__coverity_floatx
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: prepend_arg Value: --no_predefined_feature_test_macros
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: prepend_arg Value: --no_stdarg_builtin
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: prepend_arg Value: --enable_128bit_int
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: prepend_arg Value: --no_predefined_cplusplus
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: prepend_arg Value: -w
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: prepend_arg Value: --no_predefines
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: prepend_arg Value: --comp_ver
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: prepend_arg Value: 13.3.0
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: prepend_arg Value: --size_t_type=m
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: prepend_arg Value: --ptrdiff_t_type=l
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: prepend_arg Value: --type_sizes=xl8i4s2e16d8f4P8
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: prepend_arg Value: --type_alignments=xl8i4s2e16d8f4P8
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: prepend_arg Value: --char_bit_size=8
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: prepend_arg Value: --restrict
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: prepend_arg Value: --gnu_carriage_return_line_terminator
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: prepend_arg Value: --wchar_t_type=i
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: prepend_arg Value: --no_multiline_string
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: prepend_arg Value: --no_trigraphs
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: prepend_arg Value: --ignore_calling_convention
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: prepend_arg Value: --c11
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: prepend_arg Value: --enable_80bit_float
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: prepend_arg Value: --enable_128bit_float
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: prepend_arg Value: --allow__bool
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: prepend_arg Value: --macro_stack_pragmas
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: prepend_arg Value: --inline_keyword
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: prepend_arg Value: --has_include_macro
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: prepend_arg Value: --has_include_next_macro
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: prepend_arg Value: --has_cpp_attribute_macro
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: prepend_arg Value: --no_predefines
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: skip_file Value: conftest\.c{1,2}$
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: skip_file Value: conftest\.cpp$
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: skip_file Value: cgo-cc-input-[0-9]+\.(c|cc|cpp|cxx)
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: opt_preinclude_file Value: /opt/cov-analysis-linux64-2025.3.0/config/gcc-config-0/../user_nodefs.h
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: pch_options
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>           Node: archetype Value: gcc
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: link_options
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/gcc/x86_64-linux-gnu/13/
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../../x86_64-linux-gnu/lib/x86_64-linux-gnu/13/
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../../x86_64-linux-gnu/lib/x86_64-linux-gnu/
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../../x86_64-linux-gnu/lib/../lib/
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/13/
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: library_search_path Value: /lib/x86_64-linux-gnu/13/
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: library_search_path Value: /lib/x86_64-linux-gnu/
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: library_search_path Value: /lib/../lib/
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/x86_64-linux-gnu/13/
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/x86_64-linux-gnu/
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/../lib/
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../../x86_64-linux-gnu/lib/
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: library_search_path Value: /lib/
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/libgcc.a
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/libgcc_s.so
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/libgcc_s.so.1
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/libgcc.a
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/libc.so
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: implicit_link_input Value: /lib/x86_64-linux-gnu/libc.so.6
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/x86_64-linux-gnu/libc_nonshared.a
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: implicit_link_input Value: /lib64/ld-linux-x86-64.so.2
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/x86_64-linux-gnu/libc_nonshared.a
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: implicit_link_input Value: /lib64/ld-linux-x86-64.so.2
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/libgcc.a
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/libgcc_s.so
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/libgcc_s.so.1
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/libgcc.a
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: expand
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>           Node: options
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>             Node: replace_arg_regex
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>               Node: replace Value: @(.*)
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>               Node: with Value: --coverity_resp_file=$1
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: pre_trans
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>           Node: options
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>             Node: intern_trans Value: gnu_pre_translate
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: trans
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>           Node: options
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>             Node: includes_from_env_var Value: CPATH
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>             Node: includes_from_env_var_empty_is_cwd Value: true
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: trans
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>           Node: options
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>             Node: includes_from_env_var Value: C_INCLUDE_PATH
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>             Node: pre_prepend_arg Value: --c
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>         Node: begin_command_line_config
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|>   Node: md5 Value: 16f460a6bb12b458a4ea6b11953a1148
+2026-04-09T08:37:17.578319Z|cov-build|265105|info|> 
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|> Configuration read from: /opt/cov-analysis-linux64-2025.3.0/config/g++-config-0/coverity_config.xml
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|> Node: coverity
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>   Node: cit_version Value: 1
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>   Node: config
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>     Node: build
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>       Node: compiler
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: comp_name Value: gcc
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: comp_name Value: gcc-13
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: comp_name Value: x86_64-linux-gnu-gcc-13
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: comp_dir Value: /usr/bin
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: comp_translator Value: g++
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: comp_lang Value: C++
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: comp_front_end Value: cov-emit
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: comp_desc Value: GNU C++ Compiler
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: comp_next_type Value: g++cc
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: comp_generic Value: gnu
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: comp_require
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: id Value: g++-gcc-13.3.0-0
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: version Value: 13.3.0
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: is_compiler Value: true
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: is_linker Value: true
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: target_platform Value: all
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>       Node: options
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: id Value: g++-gcc-13.3.0-0
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: compile_options
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: sysinclude_dir Value: /usr/include/c++/13
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: sysinclude_dir Value: /usr/include/x86_64-linux-gnu/c++/13
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: sysinclude_dir Value: /usr/include/c++/13/backward
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: sysinclude_dir Value: /usr/lib/gcc/x86_64-linux-gnu/13/include
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: sysinclude_dir Value: /usr/local/include
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: sysinclude_dir Value: /usr/include/x86_64-linux-gnu
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: sysinclude_dir Value: /usr/include
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: dryrun_switch Value: -E
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: dryrun_switch Value: -v
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: dump_macros_arg Value: -dM
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: dump_macros_arg Value: -E
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: preprocess_remove_arg Value: -o.+
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: preprocess_remove_arg Value: -c
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: preprocess_remove_arg Value: -Werror
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: preprocess_remove_next_arg Value: -o
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: preprocess_switch Value: -xc++
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: preprocess_switch Value: -E
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: preprocess_switch Value: -U__BLOCKS__
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: preprocess_compile_switch Value: -C
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: preprocess_output Value: -
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: dryrun_output Value: 2
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: pre_preinclude_file Value: /opt/cov-analysis-linux64-2025.3.0/config/g++-config-0/coverity-compiler-compat.h
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: macro_pre_preinclude_file Value: /opt/cov-analysis-linux64-2025.3.0/config/g++-config-0/coverity-macro-compat.h
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: prepend_arg Value: --coverity_config_md5=452c8fed3c16cb549dbb8a91bf6a75c6
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: prepend_arg Value: --add_type_modifier=__coverity___fpreg
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: prepend_arg Value: --add_type_modifier=__coverity_decimal
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: prepend_arg Value: --add_type_modifier=__coverity_float
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: prepend_arg Value: --add_type_modifier=__coverity_floatx
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: prepend_arg Value: --no_predefined_feature_test_macros
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: prepend_arg Value: --no_stdarg_builtin
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: prepend_arg Value: --enable_128bit_int
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: prepend_arg Value: --no_predefined_cplusplus
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: prepend_arg Value: -w
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: prepend_arg Value: --no_predefines
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: prepend_arg Value: --comp_ver
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: prepend_arg Value: 13.3.0
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: prepend_arg Value: --size_t_type=m
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: prepend_arg Value: --ptrdiff_t_type=l
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: prepend_arg Value: --type_sizes=w4xl8i4s2e16d8f4P8
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: prepend_arg Value: --type_alignments=w4xl8i4s2e16d8f4P8
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: prepend_arg Value: --char_bit_size=8
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: prepend_arg Value: --gnu_carriage_return_line_terminator
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: prepend_arg Value: --wchar_t_keyword
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: prepend_arg Value: --no_multiline_string
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: prepend_arg Value: --no_trigraphs
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: prepend_arg Value: --ignore_calling_convention
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: prepend_arg Value: --enable_80bit_float
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: prepend_arg Value: --enable_128bit_float
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: prepend_arg Value: --macro_stack_pragmas
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: prepend_arg Value: --exceptions
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: prepend_arg Value: --arg_dependent_overload
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: prepend_arg Value: --inline_keyword
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: prepend_arg Value: --has_include_macro
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: prepend_arg Value: --has_include_next_macro
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: prepend_arg Value: --has_cpp_attribute_macro
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: prepend_arg Value: --no_predefines
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: skip_file Value: conftest\.c{1,2}$
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: skip_file Value: conftest\.cpp$
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: skip_file Value: cgo-cc-input-[0-9]+\.(c|cc|cpp|cxx)
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: opt_preinclude_file Value: /opt/cov-analysis-linux64-2025.3.0/config/g++-config-0/../user_nodefs.h
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: pch_options
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>           Node: archetype Value: gcc
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: link_options
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/gcc/x86_64-linux-gnu/13/
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../../x86_64-linux-gnu/lib/x86_64-linux-gnu/13/
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../../x86_64-linux-gnu/lib/x86_64-linux-gnu/
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../../x86_64-linux-gnu/lib/../lib/
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/13/
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: library_search_path Value: /lib/x86_64-linux-gnu/13/
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: library_search_path Value: /lib/x86_64-linux-gnu/
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: library_search_path Value: /lib/../lib/
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/x86_64-linux-gnu/13/
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/x86_64-linux-gnu/
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/../lib/
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../../x86_64-linux-gnu/lib/
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: library_search_path Value: /lib/
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/libgcc.a
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/libgcc_s.so
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/libgcc_s.so.1
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/libgcc.a
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/libc.so
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: implicit_link_input Value: /lib/x86_64-linux-gnu/libc.so.6
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/x86_64-linux-gnu/libc_nonshared.a
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: implicit_link_input Value: /lib64/ld-linux-x86-64.so.2
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/x86_64-linux-gnu/libc_nonshared.a
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: implicit_link_input Value: /lib64/ld-linux-x86-64.so.2
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/libgcc.a
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/libgcc_s.so
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/libgcc_s.so.1
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/libgcc.a
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: pre_trans
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>           Node: options
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>             Node: pre_prepend_arg Value: -coverity_c_suffixes_are_cxx
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: trans
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>           Node: options
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>             Node: includes_from_env_var Value: CPLUS_INCLUDE_PATH
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>             Node: pre_prepend_arg Value: --c++
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: expand
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>           Node: options
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>             Node: replace_arg_regex
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>               Node: replace Value: @(.*)
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>               Node: with Value: --coverity_resp_file=$1
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: pre_trans
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>           Node: options
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>             Node: intern_trans Value: gnu_pre_translate
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: trans
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>           Node: options
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>             Node: includes_from_env_var Value: CPATH
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>             Node: includes_from_env_var_empty_is_cwd Value: true
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>         Node: begin_command_line_config
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|>   Node: md5 Value: 37270df81172e8b7f326b444557cb284
+2026-04-09T08:37:17.578530Z|cov-build|265105|info|> 
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|> Configuration read from: /opt/cov-analysis-linux64-2025.3.0/config/g++cc-config-0/coverity_config.xml
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|> Node: coverity
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>   Node: cit_version Value: 1
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>   Node: config
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>     Node: build
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>       Node: compiler
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: comp_name Value: gcc
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: comp_name Value: gcc-13
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: comp_name Value: x86_64-linux-gnu-gcc-13
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: comp_dir Value: /usr/bin
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: comp_translator Value: g++cc
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: comp_lang Value: C
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: comp_front_end Value: cov-emit
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: comp_desc Value: GNU C++ Compiler
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: comp_generic Value: gnu
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: comp_require
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: id Value: g++cc-gcc-13.3.0-0
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: version Value: 13.3.0
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: is_compiler Value: true
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: is_linker Value: true
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: target_platform Value: all
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>       Node: options
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: id Value: g++cc-gcc-13.3.0-0
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: compile_options
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: sysinclude_dir Value: /usr/lib/gcc/x86_64-linux-gnu/13/include
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: sysinclude_dir Value: /usr/local/include
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: sysinclude_dir Value: /usr/include/x86_64-linux-gnu
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: sysinclude_dir Value: /usr/include
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: dryrun_switch Value: -xc
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: dryrun_switch Value: -E
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: dryrun_switch Value: -v
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: dump_macros_arg Value: -xc
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: dump_macros_arg Value: -dM
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: dump_macros_arg Value: -E
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: preprocess_remove_arg Value: -o.+
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: preprocess_remove_arg Value: -c
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: preprocess_remove_arg Value: -Werror
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: preprocess_remove_next_arg Value: -o
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: preprocess_switch Value: -E
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: preprocess_switch Value: -U__BLOCKS__
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: preprocess_switch Value: -xc
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: preprocess_compile_switch Value: -C
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: preprocess_output Value: -
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: dryrun_output Value: 2
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: pre_preinclude_file Value: /opt/cov-analysis-linux64-2025.3.0/config/g++cc-config-0/coverity-compiler-compat.h
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: macro_pre_preinclude_file Value: /opt/cov-analysis-linux64-2025.3.0/config/g++cc-config-0/coverity-macro-compat.h
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: prepend_arg Value: --coverity_config_md5=da6f3da407613875473aaf91d1d1ae58
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: prepend_arg Value: --fixed_point
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: prepend_arg Value: --add_type_modifier=__coverity___fpreg
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: prepend_arg Value: --add_type_modifier=__coverity_decimal
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: prepend_arg Value: --add_type_modifier=__coverity_float
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: prepend_arg Value: --add_type_modifier=__coverity_floatx
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: prepend_arg Value: --no_predefined_feature_test_macros
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: prepend_arg Value: --no_stdarg_builtin
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: prepend_arg Value: --enable_128bit_int
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: prepend_arg Value: --no_predefined_cplusplus
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: prepend_arg Value: -w
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: prepend_arg Value: --no_predefines
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: prepend_arg Value: --comp_ver
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: prepend_arg Value: 13.3.0
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: prepend_arg Value: --size_t_type=m
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: prepend_arg Value: --ptrdiff_t_type=l
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: prepend_arg Value: --type_sizes=xl8i4s2e16d8f4P8
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: prepend_arg Value: --type_alignments=xl8i4s2e16d8f4P8
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: prepend_arg Value: --char_bit_size=8
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: prepend_arg Value: --restrict
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: prepend_arg Value: --gnu_carriage_return_line_terminator
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: prepend_arg Value: --wchar_t_type=i
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: prepend_arg Value: --no_multiline_string
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: prepend_arg Value: --no_trigraphs
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: prepend_arg Value: --ignore_calling_convention
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: prepend_arg Value: --c11
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: prepend_arg Value: --enable_80bit_float
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: prepend_arg Value: --enable_128bit_float
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: prepend_arg Value: --allow__bool
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: prepend_arg Value: --macro_stack_pragmas
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: prepend_arg Value: --inline_keyword
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: prepend_arg Value: --has_include_macro
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: prepend_arg Value: --has_include_next_macro
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: prepend_arg Value: --has_cpp_attribute_macro
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: prepend_arg Value: --no_predefines
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: skip_file Value: conftest\.c{1,2}$
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: skip_file Value: conftest\.cpp$
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: skip_file Value: cgo-cc-input-[0-9]+\.(c|cc|cpp|cxx)
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: opt_preinclude_file Value: /opt/cov-analysis-linux64-2025.3.0/config/g++cc-config-0/../user_nodefs.h
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: pch_options
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>           Node: archetype Value: gcc
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: link_options
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/gcc/x86_64-linux-gnu/13/
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../../x86_64-linux-gnu/lib/x86_64-linux-gnu/13/
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../../x86_64-linux-gnu/lib/x86_64-linux-gnu/
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../../x86_64-linux-gnu/lib/../lib/
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/13/
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: library_search_path Value: /lib/x86_64-linux-gnu/13/
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: library_search_path Value: /lib/x86_64-linux-gnu/
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: library_search_path Value: /lib/../lib/
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/x86_64-linux-gnu/13/
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/x86_64-linux-gnu/
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/../lib/
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../../x86_64-linux-gnu/lib/
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: library_search_path Value: /lib/
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/libgcc.a
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/libgcc_s.so
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/libgcc_s.so.1
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/libgcc.a
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/libc.so
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: implicit_link_input Value: /lib/x86_64-linux-gnu/libc.so.6
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/x86_64-linux-gnu/libc_nonshared.a
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: implicit_link_input Value: /lib64/ld-linux-x86-64.so.2
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/x86_64-linux-gnu/libc_nonshared.a
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: implicit_link_input Value: /lib64/ld-linux-x86-64.so.2
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/libgcc.a
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/libgcc_s.so
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/libgcc_s.so.1
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/libgcc.a
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: expand
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>           Node: options
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>             Node: replace_arg_regex
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>               Node: replace Value: @(.*)
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>               Node: with Value: --coverity_resp_file=$1
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: pre_trans
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>           Node: options
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>             Node: intern_trans Value: gnu_pre_translate
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: trans
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>           Node: options
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>             Node: includes_from_env_var Value: CPATH
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>             Node: includes_from_env_var_empty_is_cwd Value: true
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: trans
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>           Node: options
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>             Node: includes_from_env_var Value: C_INCLUDE_PATH
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>             Node: pre_prepend_arg Value: --c
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>         Node: begin_command_line_config
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|>   Node: md5 Value: ec56c3b2537ac700db819a0181cdc8c3
+2026-04-09T08:37:17.578746Z|cov-build|265105|info|> 
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|> Configuration read from: /opt/cov-analysis-linux64-2025.3.0/config/g++-config-1/coverity_config.xml
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|> Node: coverity
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>   Node: cit_version Value: 1
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>   Node: config
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>     Node: build
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>       Node: compiler
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: comp_name Value: g++
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: comp_name Value: g++-13
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: comp_name Value: x86_64-linux-gnu-g++-13
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: comp_dir Value: /usr/bin
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: comp_translator Value: g++
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: comp_lang Value: C++
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: comp_front_end Value: cov-emit
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: comp_desc Value: GNU C++ Compiler
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: comp_next_type Value: g++cc
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: comp_generic Value: gnu
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: comp_require
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: id Value: g++-g++-13.3.0-1
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: version Value: 13.3.0
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: is_compiler Value: true
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: is_linker Value: true
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: target_platform Value: all
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>       Node: options
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: id Value: g++-g++-13.3.0-1
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: compile_options
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: sysinclude_dir Value: /usr/include/c++/13
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: sysinclude_dir Value: /usr/include/x86_64-linux-gnu/c++/13
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: sysinclude_dir Value: /usr/include/c++/13/backward
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: sysinclude_dir Value: /usr/lib/gcc/x86_64-linux-gnu/13/include
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: sysinclude_dir Value: /usr/local/include
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: sysinclude_dir Value: /usr/include/x86_64-linux-gnu
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: sysinclude_dir Value: /usr/include
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: dryrun_switch Value: -E
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: dryrun_switch Value: -v
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: dump_macros_arg Value: -dM
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: dump_macros_arg Value: -E
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: preprocess_remove_arg Value: -o.+
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: preprocess_remove_arg Value: -c
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: preprocess_remove_arg Value: -Werror
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: preprocess_remove_next_arg Value: -o
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: preprocess_switch Value: -xc++
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: preprocess_switch Value: -E
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: preprocess_switch Value: -U__BLOCKS__
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: preprocess_compile_switch Value: -C
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: preprocess_output Value: -
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: dryrun_output Value: 2
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: pre_preinclude_file Value: /opt/cov-analysis-linux64-2025.3.0/config/g++-config-1/coverity-compiler-compat.h
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: macro_pre_preinclude_file Value: /opt/cov-analysis-linux64-2025.3.0/config/g++-config-1/coverity-macro-compat.h
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: prepend_arg Value: --coverity_config_md5=452c8fed3c16cb549dbb8a91bf6a75c6
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: prepend_arg Value: --add_type_modifier=__coverity___fpreg
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: prepend_arg Value: --add_type_modifier=__coverity_decimal
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: prepend_arg Value: --add_type_modifier=__coverity_float
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: prepend_arg Value: --add_type_modifier=__coverity_floatx
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: prepend_arg Value: --no_predefined_feature_test_macros
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: prepend_arg Value: --no_stdarg_builtin
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: prepend_arg Value: --enable_128bit_int
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: prepend_arg Value: --no_predefined_cplusplus
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: prepend_arg Value: -w
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: prepend_arg Value: --no_predefines
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: prepend_arg Value: --comp_ver
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: prepend_arg Value: 13.3.0
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: prepend_arg Value: --size_t_type=m
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: prepend_arg Value: --ptrdiff_t_type=l
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: prepend_arg Value: --type_sizes=w4xl8i4s2e16d8f4P8
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: prepend_arg Value: --type_alignments=w4xl8i4s2e16d8f4P8
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: prepend_arg Value: --char_bit_size=8
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: prepend_arg Value: --gnu_carriage_return_line_terminator
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: prepend_arg Value: --wchar_t_keyword
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: prepend_arg Value: --no_multiline_string
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: prepend_arg Value: --no_trigraphs
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: prepend_arg Value: --ignore_calling_convention
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: prepend_arg Value: --enable_80bit_float
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: prepend_arg Value: --enable_128bit_float
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: prepend_arg Value: --macro_stack_pragmas
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: prepend_arg Value: --exceptions
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: prepend_arg Value: --arg_dependent_overload
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: prepend_arg Value: --inline_keyword
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: prepend_arg Value: --has_include_macro
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: prepend_arg Value: --has_include_next_macro
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: prepend_arg Value: --has_cpp_attribute_macro
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: prepend_arg Value: --no_predefines
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: skip_file Value: conftest\.c{1,2}$
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: skip_file Value: conftest\.cpp$
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: skip_file Value: cgo-cc-input-[0-9]+\.(c|cc|cpp|cxx)
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: opt_preinclude_file Value: /opt/cov-analysis-linux64-2025.3.0/config/g++-config-1/../user_nodefs.h
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: pch_options
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>           Node: archetype Value: gcc
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: link_options
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/gcc/x86_64-linux-gnu/13/
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../../x86_64-linux-gnu/lib/x86_64-linux-gnu/13/
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../../x86_64-linux-gnu/lib/x86_64-linux-gnu/
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../../x86_64-linux-gnu/lib/../lib/
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/13/
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: library_search_path Value: /lib/x86_64-linux-gnu/13/
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: library_search_path Value: /lib/x86_64-linux-gnu/
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: library_search_path Value: /lib/../lib/
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/x86_64-linux-gnu/13/
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/x86_64-linux-gnu/
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/../lib/
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../../x86_64-linux-gnu/lib/
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: library_search_path Value: /lib/
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/libstdc++.so
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/libm.so
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: implicit_link_input Value: /lib/x86_64-linux-gnu/libm.so.6
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: implicit_link_input Value: /lib/x86_64-linux-gnu/libmvec.so.1
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/libgcc_s.so
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/libgcc_s.so.1
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/libgcc.a
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/libgcc.a
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/libc.so
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: implicit_link_input Value: /lib/x86_64-linux-gnu/libc.so.6
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/x86_64-linux-gnu/libc_nonshared.a
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: implicit_link_input Value: /lib64/ld-linux-x86-64.so.2
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/x86_64-linux-gnu/libc_nonshared.a
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: implicit_link_input Value: /lib64/ld-linux-x86-64.so.2
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/libgcc_s.so
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/libgcc_s.so.1
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/libgcc.a
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/libgcc.a
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: pre_trans
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>           Node: options
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>             Node: pre_prepend_arg Value: -coverity_c_suffixes_are_cxx
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: trans
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>           Node: options
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>             Node: includes_from_env_var Value: CPLUS_INCLUDE_PATH
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>             Node: pre_prepend_arg Value: --c++
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: expand
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>           Node: options
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>             Node: replace_arg_regex
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>               Node: replace Value: @(.*)
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>               Node: with Value: --coverity_resp_file=$1
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: pre_trans
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>           Node: options
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>             Node: intern_trans Value: gnu_pre_translate
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: trans
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>           Node: options
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>             Node: includes_from_env_var Value: CPATH
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>             Node: includes_from_env_var_empty_is_cwd Value: true
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>         Node: begin_command_line_config
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|>   Node: md5 Value: 0729a8b8e33d26840600f9715f45b265
+2026-04-09T08:37:17.578964Z|cov-build|265105|info|> 
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|> Configuration read from: /opt/cov-analysis-linux64-2025.3.0/config/g++cc-config-1/coverity_config.xml
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|> Node: coverity
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>   Node: cit_version Value: 1
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>   Node: config
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>     Node: build
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>       Node: compiler
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: comp_name Value: g++
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: comp_name Value: g++-13
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: comp_name Value: x86_64-linux-gnu-g++-13
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: comp_dir Value: /usr/bin
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: comp_translator Value: g++cc
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: comp_lang Value: C
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: comp_front_end Value: cov-emit
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: comp_desc Value: GNU C++ Compiler
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: comp_generic Value: gnu
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: comp_require
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: id Value: g++cc-g++-13.3.0-1
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: version Value: 13.3.0
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: is_compiler Value: true
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: is_linker Value: true
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: target_platform Value: all
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>       Node: options
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: id Value: g++cc-g++-13.3.0-1
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: compile_options
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: sysinclude_dir Value: /usr/lib/gcc/x86_64-linux-gnu/13/include
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: sysinclude_dir Value: /usr/local/include
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: sysinclude_dir Value: /usr/include/x86_64-linux-gnu
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: sysinclude_dir Value: /usr/include
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: dryrun_switch Value: -xc
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: dryrun_switch Value: -E
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: dryrun_switch Value: -v
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: dump_macros_arg Value: -xc
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: dump_macros_arg Value: -dM
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: dump_macros_arg Value: -E
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: preprocess_remove_arg Value: -o.+
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: preprocess_remove_arg Value: -c
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: preprocess_remove_arg Value: -Werror
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: preprocess_remove_next_arg Value: -o
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: preprocess_switch Value: -E
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: preprocess_switch Value: -U__BLOCKS__
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: preprocess_switch Value: -xc
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: preprocess_compile_switch Value: -C
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: preprocess_output Value: -
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: dryrun_output Value: 2
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: pre_preinclude_file Value: /opt/cov-analysis-linux64-2025.3.0/config/g++cc-config-1/coverity-compiler-compat.h
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: macro_pre_preinclude_file Value: /opt/cov-analysis-linux64-2025.3.0/config/g++cc-config-1/coverity-macro-compat.h
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: prepend_arg Value: --coverity_config_md5=da6f3da407613875473aaf91d1d1ae58
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: prepend_arg Value: --fixed_point
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: prepend_arg Value: --add_type_modifier=__coverity___fpreg
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: prepend_arg Value: --add_type_modifier=__coverity_decimal
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: prepend_arg Value: --add_type_modifier=__coverity_float
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: prepend_arg Value: --add_type_modifier=__coverity_floatx
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: prepend_arg Value: --no_predefined_feature_test_macros
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: prepend_arg Value: --no_stdarg_builtin
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: prepend_arg Value: --enable_128bit_int
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: prepend_arg Value: --no_predefined_cplusplus
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: prepend_arg Value: -w
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: prepend_arg Value: --no_predefines
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: prepend_arg Value: --comp_ver
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: prepend_arg Value: 13.3.0
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: prepend_arg Value: --size_t_type=m
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: prepend_arg Value: --ptrdiff_t_type=l
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: prepend_arg Value: --type_sizes=xl8i4s2e16d8f4P8
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: prepend_arg Value: --type_alignments=xl8i4s2e16d8f4P8
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: prepend_arg Value: --char_bit_size=8
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: prepend_arg Value: --restrict
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: prepend_arg Value: --gnu_carriage_return_line_terminator
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: prepend_arg Value: --wchar_t_type=i
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: prepend_arg Value: --no_multiline_string
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: prepend_arg Value: --no_trigraphs
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: prepend_arg Value: --ignore_calling_convention
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: prepend_arg Value: --c11
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: prepend_arg Value: --enable_80bit_float
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: prepend_arg Value: --enable_128bit_float
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: prepend_arg Value: --allow__bool
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: prepend_arg Value: --macro_stack_pragmas
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: prepend_arg Value: --inline_keyword
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: prepend_arg Value: --has_include_macro
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: prepend_arg Value: --has_include_next_macro
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: prepend_arg Value: --has_cpp_attribute_macro
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: prepend_arg Value: --no_predefines
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: skip_file Value: conftest\.c{1,2}$
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: skip_file Value: conftest\.cpp$
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: skip_file Value: cgo-cc-input-[0-9]+\.(c|cc|cpp|cxx)
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: opt_preinclude_file Value: /opt/cov-analysis-linux64-2025.3.0/config/g++cc-config-1/../user_nodefs.h
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: pch_options
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>           Node: archetype Value: gcc
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: link_options
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/gcc/x86_64-linux-gnu/13/
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../../x86_64-linux-gnu/lib/x86_64-linux-gnu/13/
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../../x86_64-linux-gnu/lib/x86_64-linux-gnu/
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../../x86_64-linux-gnu/lib/../lib/
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/13/
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: library_search_path Value: /lib/x86_64-linux-gnu/13/
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: library_search_path Value: /lib/x86_64-linux-gnu/
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: library_search_path Value: /lib/../lib/
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/x86_64-linux-gnu/13/
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/x86_64-linux-gnu/
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/../lib/
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../../x86_64-linux-gnu/lib/
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: library_search_path Value: /lib/
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/libstdc++.so
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/libm.so
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: implicit_link_input Value: /lib/x86_64-linux-gnu/libm.so.6
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: implicit_link_input Value: /lib/x86_64-linux-gnu/libmvec.so.1
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/libgcc_s.so
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/libgcc_s.so.1
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/libgcc.a
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/libgcc.a
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/libc.so
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: implicit_link_input Value: /lib/x86_64-linux-gnu/libc.so.6
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/x86_64-linux-gnu/libc_nonshared.a
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: implicit_link_input Value: /lib64/ld-linux-x86-64.so.2
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/x86_64-linux-gnu/libc_nonshared.a
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: implicit_link_input Value: /lib64/ld-linux-x86-64.so.2
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/libgcc_s.so
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/libgcc_s.so.1
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/libgcc.a
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/libgcc.a
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: implicit_link_input Value: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: expand
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>           Node: options
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>             Node: replace_arg_regex
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>               Node: replace Value: @(.*)
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>               Node: with Value: --coverity_resp_file=$1
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: pre_trans
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>           Node: options
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>             Node: intern_trans Value: gnu_pre_translate
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: trans
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>           Node: options
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>             Node: includes_from_env_var Value: CPATH
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>             Node: includes_from_env_var_empty_is_cwd Value: true
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: trans
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>           Node: options
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>             Node: includes_from_env_var Value: C_INCLUDE_PATH
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>             Node: pre_prepend_arg Value: --c
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>         Node: begin_command_line_config
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|>   Node: md5 Value: 67cb8e9faf9ffed3d03a329bd913ef89
+2026-04-09T08:37:17.579186Z|cov-build|265105|info|> 
+2026-04-09T08:37:17.579400Z|cov-build|265105|info|> Configuration read from: /opt/cov-analysis-linux64-2025.3.0/config/ld-config-0/coverity_config.xml
+2026-04-09T08:37:17.579400Z|cov-build|265105|info|> Node: coverity
+2026-04-09T08:37:17.579400Z|cov-build|265105|info|>   Node: cit_version Value: 1
+2026-04-09T08:37:17.579400Z|cov-build|265105|info|>   Node: config
+2026-04-09T08:37:17.579400Z|cov-build|265105|info|>     Node: build
+2026-04-09T08:37:17.579400Z|cov-build|265105|info|>       Node: compiler
+2026-04-09T08:37:17.579400Z|cov-build|265105|info|>         Node: comp_name Value: ld
+2026-04-09T08:37:17.579400Z|cov-build|265105|info|>         Node: comp_name Value: x86_64-linux-gnu-ld
+2026-04-09T08:37:17.579400Z|cov-build|265105|info|>         Node: comp_name Value: x86_64-linux-gnu-ld.bfd
+2026-04-09T08:37:17.579400Z|cov-build|265105|info|>         Node: comp_dir Value: /usr/bin
+2026-04-09T08:37:17.579400Z|cov-build|265105|info|>         Node: comp_translator Value: ld
+2026-04-09T08:37:17.579400Z|cov-build|265105|info|>         Node: comp_lang Value: C++
+2026-04-09T08:37:17.579400Z|cov-build|265105|info|>         Node: comp_front_end Value: cov-emit
+2026-04-09T08:37:17.579400Z|cov-build|265105|info|>         Node: comp_desc Value: GNU C/C++ Linker
+2026-04-09T08:37:17.579400Z|cov-build|265105|info|>         Node: comp_generic Value: ld
+2026-04-09T08:37:17.579400Z|cov-build|265105|info|>         Node: id Value: ld-ld-0
+2026-04-09T08:37:17.579400Z|cov-build|265105|info|>         Node: is_compiler Value: false
+2026-04-09T08:37:17.579400Z|cov-build|265105|info|>         Node: is_linker Value: true
+2026-04-09T08:37:17.579400Z|cov-build|265105|info|>       Node: options
+2026-04-09T08:37:17.579400Z|cov-build|265105|info|>         Node: id Value: ld-ld-0
+2026-04-09T08:37:17.579400Z|cov-build|265105|info|>         Node: link_options
+2026-04-09T08:37:17.579400Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/local/lib/x86_64-linux-gnu
+2026-04-09T08:37:17.579400Z|cov-build|265105|info|>         Node: library_search_path Value: /lib/x86_64-linux-gnu
+2026-04-09T08:37:17.579400Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/x86_64-linux-gnu
+2026-04-09T08:37:17.579400Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib/x86_64-linux-gnu64
+2026-04-09T08:37:17.579400Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/local/lib64
+2026-04-09T08:37:17.579400Z|cov-build|265105|info|>         Node: library_search_path Value: /lib64
+2026-04-09T08:37:17.579400Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib64
+2026-04-09T08:37:17.579400Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/local/lib
+2026-04-09T08:37:17.579400Z|cov-build|265105|info|>         Node: library_search_path Value: /lib
+2026-04-09T08:37:17.579400Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/lib
+2026-04-09T08:37:17.579400Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/x86_64-linux-gnu/lib64
+2026-04-09T08:37:17.579400Z|cov-build|265105|info|>         Node: library_search_path Value: /usr/x86_64-linux-gnu/lib
+2026-04-09T08:37:17.579400Z|cov-build|265105|info|>         Node: begin_command_line_config
+2026-04-09T08:37:17.579400Z|cov-build|265105|info|>   Node: md5 Value: 1b5d7553988ecb815982d43c29ad861f
+2026-04-09T08:37:17.579400Z|cov-build|265105|info|> 
+2026-04-09T08:37:17.579450Z|cov-build|265105|info|> Configuration read from: /opt/cov-analysis-linux64-2025.3.0/config/ar-config-0/coverity_config.xml
+2026-04-09T08:37:17.579450Z|cov-build|265105|info|> Node: coverity
+2026-04-09T08:37:17.579450Z|cov-build|265105|info|>   Node: cit_version Value: 1
+2026-04-09T08:37:17.579450Z|cov-build|265105|info|>   Node: config
+2026-04-09T08:37:17.579450Z|cov-build|265105|info|>     Node: build
+2026-04-09T08:37:17.579450Z|cov-build|265105|info|>       Node: compiler
+2026-04-09T08:37:17.579450Z|cov-build|265105|info|>         Node: comp_name Value: ar
+2026-04-09T08:37:17.579450Z|cov-build|265105|info|>         Node: comp_name Value: x86_64-linux-gnu-ar
+2026-04-09T08:37:17.579450Z|cov-build|265105|info|>         Node: comp_dir Value: /usr/bin
+2026-04-09T08:37:17.579450Z|cov-build|265105|info|>         Node: comp_translator Value: ar
+2026-04-09T08:37:17.579450Z|cov-build|265105|info|>         Node: comp_lang Value: C++
+2026-04-09T08:37:17.579450Z|cov-build|265105|info|>         Node: comp_front_end Value: cov-emit
+2026-04-09T08:37:17.579450Z|cov-build|265105|info|>         Node: comp_desc Value: UNIX-like 'ar` archiver
+2026-04-09T08:37:17.579450Z|cov-build|265105|info|>         Node: comp_generic Value: ar
+2026-04-09T08:37:17.579450Z|cov-build|265105|info|>         Node: id Value: ar-ar-0
+2026-04-09T08:37:17.579450Z|cov-build|265105|info|>         Node: is_compiler Value: false
+2026-04-09T08:37:17.579450Z|cov-build|265105|info|>         Node: is_linker Value: true
+2026-04-09T08:37:17.579450Z|cov-build|265105|info|>       Node: options
+2026-04-09T08:37:17.579450Z|cov-build|265105|info|>         Node: id Value: ar-ar-0
+2026-04-09T08:37:17.579450Z|cov-build|265105|info|>         Node: link_options
+2026-04-09T08:37:17.579450Z|cov-build|265105|info|>         Node: pre_trans
+2026-04-09T08:37:17.579450Z|cov-build|265105|info|>           Node: options
+2026-04-09T08:37:17.579450Z|cov-build|265105|info|>             Node: intern_trans Value: ar_pre_translate
+2026-04-09T08:37:17.579450Z|cov-build|265105|info|>         Node: begin_command_line_config
+2026-04-09T08:37:17.579450Z|cov-build|265105|info|>   Node: md5 Value: 0a88030e21142e1d5707f9a30278f834
+2026-04-09T08:37:17.579450Z|cov-build|265105|info|> 
+2026-04-09T08:37:17.582140Z|cov-build|265105|info|> Using LD_PRELOAD = /opt/cov-analysis-linux64-2025.3.0/bin/libcapture-original-linux64-${PLATFORM}.so
+[265108] EXECUTING: make
+[265108] EXECUTING: /bin/sh -c "cd relying_party_enclave/RATLS_Conn && make app"
+[265110] EXECUTING: make app
+[265110] EXECUTING: pkg-config --cflags mbedtls_gramine
+[265110] EXECUTING: pkg-config --libs mbedtls_gramine
+[265110] EXECUTING: cc src/client.c src/ra_tls_verify_common.c src/ra_tls_verify_dcap.c src/server.c src/util.c -O2 -fPIE -Wall -Wextra -pedantic -fPIC -pie -shared -ldl -Wl,--enable-new-dtags -lsgx_dcap_quoteverify -ljansson -o libRAtls.so
+[265114] EXECUTING: /usr/libexec/gcc/x86_64-linux-gnu/13/cc1 -quiet -imultiarch x86_64-linux-gnu src/client.c -D_FORTIFY_SOURCE=3 -quiet -dumpdir libRAtls.so- -dumpbase client.c -dumpbase-ext .c -mtune=generic -march=x86-64 -O2 -Wall -Wextra -Wpedantic -fPIC -fasynchronous-unwind-tables -fstack-protector-strong -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/cc5BCd2v.s
+[265115] EXECUTING: /usr/libexec/gcc/x86_64-linux-gnu/13/cc1 -quiet -imultiarch x86_64-linux-gnu src/ra_tls_verify_common.c -D_FORTIFY_SOURCE=3 -quiet -dumpdir libRAtls.so- -dumpbase ra_tls_verify_common.c -dumpbase-ext .c -mtune=generic -march=x86-64 -O2 -Wall -Wextra -Wpedantic -fPIC -fasynchronous-unwind-tables -fstack-protector-strong -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/cc5BCd2v.s
+[265116] EXECUTING: /usr/libexec/gcc/x86_64-linux-gnu/13/cc1 -quiet -imultiarch x86_64-linux-gnu src/ra_tls_verify_dcap.c -D_FORTIFY_SOURCE=3 -quiet -dumpdir libRAtls.so- -dumpbase ra_tls_verify_dcap.c -dumpbase-ext .c -mtune=generic -march=x86-64 -O2 -Wall -Wextra -Wpedantic -fPIC -fasynchronous-unwind-tables -fstack-protector-strong -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/cc5BCd2v.s
+[265117] EXECUTING: /usr/libexec/gcc/x86_64-linux-gnu/13/cc1 -quiet -imultiarch x86_64-linux-gnu src/server.c -D_FORTIFY_SOURCE=3 -quiet -dumpdir libRAtls.so- -dumpbase server.c -dumpbase-ext .c -mtune=generic -march=x86-64 -O2 -Wall -Wextra -Wpedantic -fPIC -fasynchronous-unwind-tables -fstack-protector-strong -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/cc5BCd2v.s
+[265118] EXECUTING: /usr/libexec/gcc/x86_64-linux-gnu/13/cc1 -quiet -imultiarch x86_64-linux-gnu src/util.c -D_FORTIFY_SOURCE=3 -quiet -dumpdir libRAtls.so- -dumpbase util.c -dumpbase-ext .c -mtune=generic -march=x86-64 -O2 -Wall -Wextra -Wpedantic -fPIC -fasynchronous-unwind-tables -fstack-protector-strong -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/cc5BCd2v.s
+[265119] EXECUTING: as --64 -o /tmp/cchRl61b.o /tmp/cc5BCd2v.s
+2026-04-09T08:37:18.103134Z|cov-build|265105|info|> Invoking cov-security-da with commands: /opt/cov-analysis-linux64-2025.3.0/bin/cov-security-da --dir /home/stian/applications.services.self-governed-remote-attest/RPE/irpe
+2026-04-09T08:37:18.121348Z|cov-build|265105|info|> Dynamic analyzer took 18 ms
+2026-04-09T08:37:18.121348Z|cov-build|265105|info|> Build time (cov-build overall): 00:00:00.562621
+2026-04-09T08:37:18.121348Z|cov-build|265105|info|> 
+2026-04-09T08:37:18.121348Z|cov-build|265105|info|> 
+2026-04-09T08:37:18.121407Z|cov-build|265105|info|> [WARNING] Build command make exited with code 2. Please verify that the build completed successfully.
+2026-04-09T08:37:18.121407Z|cov-build|265105|info|> [WARNING] No files were emitted. This may be due to a problem with your configuration
+2026-04-09T08:37:18.121407Z|cov-build|265105|info|> or because no files were actually compiled by your build command.
+2026-04-09T08:37:18.121407Z|cov-build|265105|info|> Please make sure you have configured the compilers actually used in the compilation.
+2026-04-09T08:37:18.121407Z|cov-build|265105|info|>  For more details, please look at: 
+2026-04-09T08:37:18.121407Z|cov-build|265105|info|>     /home/stian/applications.services.self-governed-remote-attest/RPE/irpe/build-log.txt

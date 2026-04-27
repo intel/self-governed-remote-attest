@@ -1,0 +1,8 @@
+colorlog
+ecdsa
+grpcio
+numpy
+protobuf
+cryptography>=43.0.1
+pycryptodomex
+toml

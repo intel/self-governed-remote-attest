@@ -1,0 +1,33 @@
+# Version: 393dab6634 p-2025.3-push-64
+# Command Line: cov-build --dir irpe make
+timer                                    ms      calls
+------------------------------------------------------
+cov-build                               550          1
+  create_or_open emit DB                  5          1
+    get_lock                              0          1
+    open emit DB                          5          1
+  add_string_to_table                     0          6
+  addEmitFileName                         0          1
+  addEnvironmentVars                      1          1
+    add_string_to_table                   1         46
+  Prepare capture                         0          1
+  Running build command                 224          1
+  generate_generic_compiler_map         283          1
+    handle_derived_compiler              25         16
+  SecurityDA                             17          1
+  (left over)                            20
+
+activity                                 ms      calls
+------------------------------------------------------
+cov-build                               550          1
+get_lock                                  0          1
+create_or_open emit DB                    5          1
+open emit DB                              5          1
+add_string_to_table                       1         52
+addEmitFileName                           0          1
+addEnvironmentVars                        1          1
+Prepare capture                           0          1
+Running build command                   224          1
+generate_generic_compiler_map           283          1
+handle_derived_compiler                  25         16
+SecurityDA                               17          1

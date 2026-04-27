@@ -1,0 +1,7 @@
+colorlog
+ecdsa
+grpcio
+protobuf >= 3.20
+cryptography >= 43.0.1
+pycryptodomex
+toml

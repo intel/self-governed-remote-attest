@@ -1,0 +1,26 @@
+version: '3.5'
+
+services:
+    fabric_client:
+        container_name: fabric-client
+        hostname: fabric-client
+        image: fabric-client
+        build:
+           context: .
+           dockerfile: ./Dockerfile
+           args:
+               - http_proxy
+               - https_proxy
+               - no_proxy
+        volumes:
+            - ./config:/root/config
+        security_opt:
+			- no-new-privileges:true  # Prevents privilege escalation via setuid or setgid binaries
+		working_dir: "/root"
+        ports:
+            - "50051:50051"
+        entrypoint: "bash -c \" \
+                   /root/startup.sh start \""
+		read_only: true   # Added to enforce a read-only root filesystem
+        stop_signal: SIGKILL
+

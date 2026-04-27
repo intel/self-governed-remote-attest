@@ -1,0 +1,9 @@
+# Version: 393dab6634 p-2025.3-push-64
+# Command Line: /opt/cov-analysis-linux64-2025.3.0/bin/cov-security-da --dir /home/stian/applications.services.self-governed-remote-attest/RPO/irpo
+timer                         ms      calls
+-------------------------------------------
+cov_security_da::run           2          1
+
+activity                      ms      calls
+-------------------------------------------
+cov_security_da::run           2          1

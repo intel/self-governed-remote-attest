@@ -1,0 +1,5 @@
+grpcio >= 1.53.2
+protobuf >=4.25.8
+pycryptodomex
+toml
+fabric-sdk-py
