@@ -26,7 +26,10 @@ import time
 import hashlib
 import grpc_client
 from Cryptodome.Hash import SHA384
-from ecdsa import SigningKey, VerifyingKey, NIST384p
+from cryptography.hazmat.primitives.asymmetric import ec
+from cryptography.hazmat.primitives import hashes
+from cryptography.hazmat.backends import default_backend
+from cryptography.exceptions import InvalidSignatur
 from Cryptodome.PublicKey import RSA
 from crypto_utils import crypto_utility
 from quote_verification import verify_dcap_quote

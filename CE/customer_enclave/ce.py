@@ -23,7 +23,11 @@ import ctypes
 import sys
 import hashlib
 from crypto_utils import crypto_utility
-from ecdsa import SigningKey, VerifyingKey, NIST384p
+
+from cryptography.hazmat.primitives.asymmetric import ec
+from cryptography.hazmat.primitives import hashes
+from cryptography.hazmat.backends import default_backend
+from cryptography.exceptions import InvalidSignatur
 from Cryptodome.PublicKey import RSA
 from utility import config as pconfig
 import ratls as RaTLS

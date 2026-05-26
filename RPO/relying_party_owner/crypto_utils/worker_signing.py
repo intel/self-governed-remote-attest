@@ -16,8 +16,13 @@
 
 import sys
 import logging
-from ecdsa import SigningKey, VerifyingKey, NIST384p
-from ecdsa.util import sigencode_der, sigdecode_der
+
+from cryptography.hazmat.primitives.asymmetric import ec
+from cryptography.hazmat.primitives import hashes
+from cryptography.hazmat.primitives import serialization
+from cryptography.exceptions import InvalidSignature
+from cryptography.hazmat.primitives.asymmetric.utils import Prehashed
+
 import crypto_utils.crypto_utility as crypto_utility
 from utility.hex_utils import hex_to_byte_array
 import crypto_utils.worker_hash as worker_hash
@@ -50,10 +55,9 @@ class WorkerSign():
         """
         Generate ECDSA (NIST384p curve) signing key pair.
         """
-        sk = SigningKey.generate(curve=NIST384p)
-        vk = sk.get_verifying_key()
-        self.sign_private_key = sk
-        self.sign_public_key = vk
+        self.sign_private_key = ec.generate_private_key(ec.SECP384R1())
+        self.sign_public_key = self.sign_private_key.public_key()
+
 
 # -------------------------------------------------------------------------
 
@@ -67,7 +71,10 @@ class WorkerSign():
             ECDSA Public (Verifiying) key as serialized PEM bytes.
         """
         if self.sign_public_key:
-            return self.sign_public_key.to_pem()
+            return self.sign_public_key.public_bytes(
+                encoding=serialization.Encoding.PEM,
+                format=serialization.PublicFormat.SubjectPublicKeyInfo
+            )
         else:
             return None
 
@@ -86,15 +93,21 @@ class WorkerSign():
             if signing_key_str is None:
                 private_key = self.sign_private_key
             else:
-                private_key = SigningKey.from_pem(signing_key_str)
-            signed = \
-                private_key.sign_digest_deterministic(
-                    message_hash_bytes,
-                    sigencode=sigencode_der)
+                private_key = serialization.load_pem_private_key(
+                    signing_key_str,
+                    password=None
+                )
+
+            signed = private_key.sign(
+                message_hash_bytes,
+                ec.ECDSA(Prehashed(hashes.SHA384()))
+            )
+
         except Exception as e:
             err_msg = "Sign message failed: " + str(e)
             logger.error(err_msg)
             raise
+
         return signed
 
 # -------------------------------------------------------------------------
@@ -112,14 +125,23 @@ class WorkerSign():
         Returns :
             Boolean.
         """
-        try:
-            vk = VerifyingKey.from_pem(pub_key_pem_bytes)
-            return vk.verify_digest(signature_bytes, message_hash_bytes,
-                                    sigdecode=sigdecode_der)
+        try:            
+            public_key = serialization.load_pem_public_key(pub_key_pem_bytes)
+            public_key.verify(
+                signature_bytes,
+                message_hash_bytes,
+                ec.ECDSA(Prehashed(hashes.SHA384()))
+            )
+            return True
+
+        except InvalidSignature:
+            return False
+
         except Exception as e:
             err_msg = "Verify signature failed: " + str(e)
             logger.error(err_msg)
             return False
+
 
 # -------------------------------------------------------------------------
 
